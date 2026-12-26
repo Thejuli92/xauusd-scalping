@@ -20,4 +20,17 @@ Expert Advisor de scalping para oro (XAUUSD) en M5.
 3. Compila en MetaEditor (F7).
 4. Arrástralo al gráfico de XAUUSD y activa Algo Trading.
 
-Antes de usarlo, sigue [docs/pruebas.md](docs/pruebas.md).
+Antes de usarlo, sigue [docs/pruebas.md](docs/pruebas.# Pruebas antes de operar
+
+1. Probador de estrategias: "Cada tick basado en ticks reales", mínimo 2 años, con comisión.
+2. Ajusta `InpStartHour`, `InpEndHour` y `InpMaxSpreadPoints` a tu bróker (hora del servidor y dígitos del oro).
+3. Optimiza en un periodo y valida en otro distinto.
+4. Demo durante al menos 4 semanas.
+
+## Cuentas de fondeo
+- Confirma que la firma permite EAs y scalping, y revisa reglas de noticias y duración mínima.
+- Ajusta los límites por debajo de los de la firma, según cómo calcule el drawdown y la hora de reinicio.
+- El EA no tiene filtro de noticias.
+- Los límites pueden superarse por deslizamiento o huecos de precio.
+- El saldo inicial se guarda en las variables globales (F3). Bórralas al reiniciar un challenge.
+
